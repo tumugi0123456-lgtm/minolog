@@ -10,9 +10,9 @@ The program's screens, file names, and most reports are in Japanese. From 0.1.16
 
 ## Download
 
-Get the newest `minolog_v….zip` from [Releases](../../releases).
+Get the newest bundled build `minolog_v…_portable.zip` from [Releases](../../releases) (about 242 MB). .NET 10 and Python are inside, so no setup is needed. This is the easiest way.
 
-If you would rather not install .NET or Python, download the bundled build `minolog_v…_portable.zip` from the same page instead (about 242 MB, from 0.1.17; .NET 10 and Python are inside, no setup needed).
+If you are fine with installing .NET and Python on your PC, the smaller `minolog_v….zip` on the same page (about 107 MB) does the same things. Run `セットアップ.bat` first.
 
 ## What it does
 
