@@ -8,9 +8,9 @@
 
 ## ダウンロード
 
-[Releases](../../releases) から最新の `minolog_v….zip`(いまは `minolog_v0.2.4-beta.zip`)を落としてください。
+[Releases](../../releases) から、最新の同梱版 `minolog_v…_portable.zip`(約 242MB)を落としてください。.NET 10 と Python が中に入っていて、セットアップが要りません。いちばん手軽です。
 
-.NET や Python を PC に入れたくないときは、同じページの同梱版 `minolog_v…_portable.zip`(約 242MB。0.1.17 から)を落としてください。.NET 10 と Python が中に入っていて、セットアップが要りません。
+PC に .NET と Python を入れてよいときは、同じページの小さいほうの `minolog_v….zip`(いまは `minolog_v0.2.4-beta.zip`。約 107MB)でも、できることは同じです。最初に `セットアップ.bat` を実行してください。
 
 ## できること
 
