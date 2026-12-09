@@ -21,7 +21,7 @@ If you are fine with installing .NET and Python on your PC, the smaller `minolog
 3. Fixes missed HOLD swaps.
 4. Writes the record (JSON) and an HTML report where you can step through the board one move at a time. The report also marks "mistake" candidates by comparing each move with the choice of a strong Tetris AI (Cold Clear). Treat these as a reference only.
 
-On 7 recordings (9 boards, counting the left and right sides separately; 49,973 moves in total), 99.5% of the moves (49,738) ended up in the record. Moves that could not be read are left empty rather than guessed. Of the moves that were filled in at step 2, roughly 1 in 100 may be wrong. Moves read from the screen in step 1 can also be wrong (on one recording, 9 of 263 checked moves; mostly missed HOLD swaps, counted before step 3 corrects HOLD).
+On 7 recordings (9 boards, counting the left and right sides separately; 49,973 moves in total), 99.5% of the moves (49,738) ended up in the record. These are recordings that were also used while fixing Minolog; on a recording it has never seen, the share can be lower. Moves that could not be read are left empty rather than guessed. Of the moves that were filled in at step 2, roughly 1 in 100 may be wrong. Moves read from the screen in step 1 can also be wrong (on one recording, 9 of 263 checked moves; mostly missed HOLD swaps, counted before step 3 corrects HOLD).
 
 ## What it cannot do, and what has not been tested
 
@@ -37,18 +37,20 @@ On 7 recordings (9 boards, counting the left and right sides separately; 49,973 
 - The PC version of Puyo Puyo Tetris 2, recorded in 1920x1080 fullscreen (the author's recordings are 60 fps, about 13 Mbps; 10 Mbps or more is recommended).
 - A versus match. At the start you choose which board to read: left (1P), right (2P), or both. The board you read must be a Tetris board.
 - Very fast play or very slow piece movement may not be read (the fastest recordings read so far were about 2.4 pieces per second).
-- A YouTube video also works if you paste its URL (from 0.2.1; it must be up in 1080p). It gives more wrong moves than the original recording (about 2.5–2.8% for a 17-minute recording), so use the original recording if you have it.
+- A YouTube video also works if you paste its URL (from 0.2.1; it must be up in 1080p). It gives more wrong moves than the original recording (about 2.5–2.8% for a 17-minute recording), so use the original recording if you have it. Use this only on your own videos or on videos whose uploader allows it, and check the YouTube Terms of Service yourself.
 
 ## How to use
 
 1. Extract the zip (right-click → "Extract All"). Do not open it from inside the zip: it cannot find its other files and stops, or the results may be written to a temporary place. If you downloaded the zip with a browser, right-click the zip before extracting it, choose Properties, tick "Unblock" at the bottom and press OK. This avoids most "Windows protected your PC" warnings when opening the .bat files and exes. If the warning appears, click "More info", then "Run anyway" (Minolog is not code-signed).
-2. Double-click `ミノログ.exe` (the program with a window, from 0.1.15). The first time, press the button "最初の準備をする(1回だけ)" (first-time setup). If .NET or Python is missing, it asks whether to install them.
+2. Double-click `ミノログ.exe` (the program with a window, from 0.1.15). With the smaller zip, the first time, press the button "最初の準備をする(1回だけ)" (first-time setup). If .NET or Python is missing, it asks whether to install them. (The portable zip does not show this button; it needs no setup.)
 3. Drop your recording onto the window, choose the board (1P, 2P or both) and press "棋譜にする" (make the record).
 4. When it finishes, `入口.html` (the entry page) opens in your browser.
 
 Without the window: once, the first time, double-click `セットアップ.bat` (setup; answer `y` to install what is missing). Then drag and drop your recording onto `ミノログ.bat` and choose the board by number: `1` = 1P, `2` = 2P, `3` = both. Pressing Enter alone means 1P.
 
-Time, for one side: about 10 minutes for a 5-minute recording, and 2–3 hours for a 25-minute recording. A single long game takes longer; a 37-minute recording that contained long games took about 10 hours. Choosing both boards takes less than twice as long, because recovery for 1P and the main analysis for 2P run at the same time. While it runs it needs free disk space of about 4.5 times the size of the recording. When it finishes, the result is a few tens of MB.
+The first time, try a short recording of a few minutes; you will see the whole flow sooner.
+
+Time, for one side: about 10 minutes for a 5-minute recording, and 2–3 hours for a 25-minute recording. A single long game takes longer; a 37-minute recording that contained long games took about 10 hours. Choosing both boards takes less than twice as long, because recovery for 1P and the main analysis for 2P run at the same time. While it runs it needs free disk space of about 4.5 times the size of the recording plus 2 GB (about 9 times plus 2 GB if you choose both boards). When it finishes, the result is a few tens of MB.
 
 Results are written to `結果\<recording name>\1P\` (or `2P\`). The record itself is in `回収\棋譜_回収込み\区間\` as `kifu.json` and `kifu.chunkN.json`.
 
@@ -71,6 +73,6 @@ From 0.1.12, the zip contains `診断を作る.bat`. Double-clicking it makes a 
 
 Please read `利用条件.txt` (terms of use, in Japanese) inside the zip. In short: free to use, including for streams and videos; no warranty; unofficial; please share Minolog by linking to this page rather than re-hosting or modifying the zip.
 
-Licenses of third-party components (OpenCV, OpenCvSharp, FFmpeg, Cold Clear) are in the `ライセンス` folder inside the zip.
+Licenses of third-party components (OpenCV, OpenCvSharp, FFmpeg, Cold Clear, yt-dlp, Deno) are in the `ライセンス` folder inside the zip.
 
 "Puyo Puyo" is a trademark of SEGA. "Tetris" is a trademark of Tetris Holding.
