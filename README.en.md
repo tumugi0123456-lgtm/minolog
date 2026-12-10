@@ -37,7 +37,7 @@ On 7 recordings (9 boards, counting the left and right sides separately; 49,973 
 - The PC version of Puyo Puyo Tetris 2, recorded in 1920x1080 fullscreen (the author's recordings are 60 fps, about 13 Mbps; 10 Mbps or more is recommended).
 - A versus match. At the start you choose which board to read: left (1P), right (2P), or both. The board you read must be a Tetris board.
 - Very fast play or very slow piece movement may not be read (the fastest recordings read so far were about 2.4 pieces per second).
-- A YouTube video also works if you paste its URL (from 0.2.1; it must be up in 1080p). It gives more wrong moves than the original recording (about 2.5–2.8% for a 17-minute recording), so use the original recording if you have it. Use this only on your own videos or on videos whose uploader allows it, and check the YouTube Terms of Service yourself.
+- A YouTube video also works if you paste its URL (from 0.2.1; it must be up in 1080p). It gives more wrong moves than the original recording (about 0.5–1% on two of the author's recordings; moves misread the same way in both are not counted), so use the original recording if you have it. Use this only on your own videos or on videos whose uploader allows it, and check the YouTube Terms of Service yourself.
 
 ## How to use
 
