@@ -14,12 +14,26 @@ Get the newest bundled build `minolog_v…_portable.zip` from [Releases](../../r
 
 If you are fine with installing .NET and Python on your PC, the smaller `minolog_v….zip` on the same page (about 42 MB) does the same things. The helper programs for YouTube URLs are downloaded from their publishers on first use (the bundled build already contains them). Run `セットアップ.bat` first.
 
+![The Minolog window: drop a recording, choose the board, press the button](images/window.png)
+
 ## What it does
 
 1. Splits the recording into frames and reads the moves from the screen.
 2. For moves it could not read, solves them again from the surrounding frames and fills them in.
 3. Fixes missed HOLD swaps.
 4. Writes the record (JSON) and an HTML report where you can step through the board one move at a time. The report also marks "mistake" candidates by comparing each move with the choice of a strong Tetris AI (Cold Clear). Treat these as a reference only.
+
+When it finishes, a start page like this opens, with links to all the other pages (the pictures are from a recording of about 100 minutes by the author, read with 0.2.9-beta; the pages are shown in Japanese).
+
+![The start page: the share of moves in the record, and the list of pages](images/start.png)
+
+Move by move, you can compare where you placed the piece (blue) with the place the AI rated best (orange).
+
+![The report: the list of moves on the left, your move and the AI's move on the right](images/report.png)
+
+The mistake candidates become practice problems.
+
+![A practice problem: answer by placing the piece on the board](images/practice.png)
 
 On 7 recordings (9 boards, counting the left and right sides separately; 49,973 moves in total), 99.5% of the moves (49,738) ended up in the record. These are recordings that were also used while fixing Minolog; on a recording it has never seen, the share can be lower. Moves that could not be read are left empty rather than guessed. Not every move in the record is right. On one original-quality recording that was not used while fixing Minolog (1P, 6,063 moves), the 31 places where a second way of reading disagreed with the record were compared blind against the frames by two AI judges: in 23 of them (about 0.4%) the record was wrong (8 wrong placements, 4 missing moves, 3 moves that were not played, 6 with the timing or the number of garbage rows wrong, 2 with only the HOLD contents wrong). Only the places that disagreed were examined, so this is a lower bound. Measured in other ways: of the moves that were filled in at step 2, roughly 1 in 100 may be wrong. Moves read from the screen in step 1 can also be wrong (on one recording, 9 of 263 checked moves; mostly missed HOLD swaps, counted before step 3 corrects HOLD).
 
