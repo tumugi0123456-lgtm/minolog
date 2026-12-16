@@ -71,7 +71,7 @@ Results are written to `結果\<recording name>\1P\` (or `2P\`). The record itse
 ## Requirements
 
 - Windows 10 / 11 (64-bit)
-- .NET 9 or later Desktop Runtime and Python 3.11 or later (setup checks for both; from 0.2.0 it installs .NET 10 when .NET is missing)
+- .NET 10 or later Desktop Runtime (from 0.2.11-beta; up to 0.2.10-beta, 9 or later) and Python 3.11 or later (setup checks for both; from 0.2.0 it installs .NET 10 when .NET is missing)
 - Setup needs the internet. On a PC without it, use the bundled build `minolog_v…_portable.zip`
 - It does not need to run as administrator (whether Windows asks for permission when setup installs .NET or Python has not been tested)
 
