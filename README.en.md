@@ -64,7 +64,7 @@ Without the window: once, the first time, double-click `セットアップ.bat` 
 
 The first time, try a short recording of a few minutes; you will see the whole flow sooner.
 
-Time, for one side: about 10 minutes for a 5-minute recording, and 2–3 hours for a 25-minute recording. A single long game takes longer; a 37-minute recording that contained long games took about 10 hours. Choosing both boards takes less than twice as long, because recovery for 1P and the main analysis for 2P run at the same time. While it runs it needs free disk space of about 4.5 times the size of the recording plus 2 GB (about 9 times plus 2 GB if you choose both boards). When it finishes, the result is a few tens of MB.
+Time, for one side: a 5-minute recording took 7–15 minutes, and a 25-minute recording about 1 hour 20 minutes (measured on the author's PC; the same 5-minute recording took 7 minutes one time and 15 another; the longer one once, with 0.2.8-beta). It depends a lot on the recording. The longer a single game is, the longer it takes; a 37-minute recording that contained long games once took about 10 hours. A recording with dropped frames (moments missing because the PC was busy while recording) takes especially long: one of 2 minutes 20 seconds with 14 such gaps took about 15 minutes. Choosing both boards takes less than twice as long, because recovery for 1P and the main analysis for 2P run at the same time. While it runs it needs free disk space of about 4.5 times the size of the recording plus 2 GB (about 9 times plus 2 GB if you choose both boards). When it finishes, the result is a few tens of MB.
 
 Results are written to `結果\<recording name>\1P\` (or `2P\`). The record itself is in `回収\棋譜_回収込み\区間\` as `kifu.json` and `kifu.chunkN.json`.
 
